@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#0b1220"/>
+  <rect x="36" y="36" width="210" height="648" rx="18" fill="#14532d"/>
+  <text x="58" y="100" fill="#fff" font-family="Georgia, serif" font-size="26">Zakatjar</text>
+  <text x="58" y="150" fill="#fff" font-family="Georgia, serif" font-size="16">Charity</text>
+  <text x="280" y="110" fill="#f8fafc" font-family="Georgia, serif" font-size="34">Islamic Charity Tracker</text>
+  <rect x="280" y="230" width="920" height="70" rx="12" fill="#111827"/><text x="304" y="274" fill="#e2e8f0" font-family="Georgia, serif" font-size="22">Gift 1 · zakat · 2026-12-02</text><rect x="280" y="316" width="920" height="70" rx="12" fill="#111827"/><text x="304" y="360" fill="#e2e8f0" font-family="Georgia, serif" font-size="22">Gift 2 · sadaqah · 2026-12-03</text><rect x="280" y="402" width="920" height="70" rx="12" fill="#111827"/><text x="304" y="446" fill="#e2e8f0" font-family="Georgia, serif" font-size="22">Gift 3 · fidya · 2026-12-04</text><rect x="280" y="488" width="920" height="70" rx="12" fill="#111827"/><text x="304" y="532" fill="#e2e8f0" font-family="Georgia, serif" font-size="22">Gift 4 · kaffara · 2026-12-05</text>
+</svg>
